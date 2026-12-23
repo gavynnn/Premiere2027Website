@@ -1,6 +1,8 @@
+import { merchTopic } from './filter.mjs';
+
 // Models choose intents, never destinations. Keep all actionable links on a
 // small reviewed allowlist and display them separately from answer prose.
-export const actionNames = ['register', 'sponsorship', 'closing', 'contact'];
+export const actionNames = ['register', 'sponsorship', 'merch', 'closing', 'contact'];
 export function qualifyDocumentClaims(text, language) {
   // Historical chart values are not a promise of future commercial results.
   // A sampled model answer made this leap despite the prompt; enforce it here.
@@ -41,6 +43,7 @@ export function answerLinks(parsed, content, knowledge, message, visualFile) {
   const socialClosure = /^(?:no thanks|thank you|thanks|makasih|terima kasih|not interested|tidak tertarik|en|id)[.!\s]*$/i.test(message);
   if (socialClosure) return { sources: [], actions: [] };
   const context = message + ' ' + parsed.answer;
+  if (merchTopic.test(context)) actions.add('merch');
   if (/\b(register|registration|sign up|daftar|pendaftaran|join.*competitions?)\b/i.test(context)) actions.add('register');
   if (/\b(sponsor\w*|proposal|brosur|brochure)\b/i.test(context)) actions.add('sponsorship');
   // Social reactions are in-scope and can get a light, useful invitation.

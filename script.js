@@ -201,9 +201,47 @@
     clearTimeout(noticeTimer);
     noticeTimer = setTimeout(() => notice.classList.remove('notice-visible'), 4500);
   }
+  function mountMerch(signal) {
+    const main = document.querySelector('.merch-main');
+    if (!main) return;
+    const zoom = main.querySelector('.merch-zoom');
+    const zoomBody = zoom.querySelector('.merch-zoom-body');
+    let original;
+
+    function showSide(view, side) {
+      view.querySelector('.merch-shirt use').setAttribute('href', '#' + view.dataset.design + '-' + side);
+      view.querySelectorAll('[data-side]').forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.side === side));
+      });
+    }
+    main.addEventListener('click', event => {
+      const side = event.target.closest('[data-side]');
+      if (side) {
+        const view = side.closest('.merch-view');
+        showSide(view, side.dataset.side);
+        if (zoom.contains(view)) showSide(original, side.dataset.side);
+        return;
+      }
+      const link = event.target.closest('.merch-preview');
+      if (!link || !zoom.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      original = link.closest('.merch-view');
+      const enlarged = original.cloneNode(true);
+      enlarged.querySelector('a').replaceWith(enlarged.querySelector('.merch-shirt'));
+      zoom.querySelector('h2').textContent = original.closest('article').querySelector('h2').textContent;
+      zoomBody.replaceChildren(enlarged);
+      zoom.showModal();
+    }, { signal });
+    zoom.addEventListener('click', event => {
+      if (event.target === zoom) zoom.close();
+    }, { signal });
+    zoom.addEventListener('close', () => zoomBody.replaceChildren(), { signal });
+  }
+
   function mountPage() {
     const lifecycle = new AbortController();
     const signal = lifecycle.signal;
+    mountMerch(signal);
     const scrollCue = document.getElementById('scrollCue');
     document.querySelectorAll('.competition-card').forEach((card) => {
       if (card.getAttribute('href') !== '#') {
@@ -301,7 +339,7 @@
     // Freeze only offscreen decorations, resuming their existing animation phase
     // on return. Text, pictures, links and interactive content are never hidden.
     let motionObserver;
-    const decorations = document.querySelectorAll('.hero-planet, .journey, .comet-track, .register-banner, .ticket-spark, .merch-starfield, .scroll-cue, .register-scroll-cue');
+    const decorations = document.querySelectorAll('.hero-planet, .journey, .comet-track, .register-banner, .ticket-spark, .scroll-cue, .register-scroll-cue');
     if ('IntersectionObserver' in window) {
       motionObserver = new IntersectionObserver(entries => {
         for (const entry of entries) {

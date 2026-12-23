@@ -38,6 +38,8 @@
   copy.id.viewDocumentOnSite = 'Lihat di situs';
   copy.en.register = 'Explore competitions';
   copy.id.register = 'Lihat kompetisi';
+  copy.en.merch = 'View merch';
+  copy.id.merch = 'Lihat merch';
   copy.en.closing = 'Explore closing night';
   copy.id.closing = 'Lihat closing night';
   const language = () => window.PREMIERE_I18N?.language === 'id' ? 'id' : 'en';
@@ -138,7 +140,7 @@
       bubble.append(links);
     }
     const safeLanguage = replyLanguage === 'id' ? 'id' : 'en';
-    const destinations = { register: '/register.html?lang=' + safeLanguage, sponsorship: '/index.html?lang=' + safeLanguage + '#sponsorship', closing: '/closing-night.html?lang=' + safeLanguage };
+    const destinations = { register: '/register.html?lang=' + safeLanguage, merch: '/merch.html?lang=' + safeLanguage, sponsorship: '/index.html?lang=' + safeLanguage + '#sponsorship', closing: '/closing-night.html?lang=' + safeLanguage };
     const actions = document.createElement('div');
     actions.className = 'chat-actions';
     for (const name of [...new Set(actionNames)].slice(0, 3)) {

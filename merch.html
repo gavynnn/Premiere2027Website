@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="The Premiere 2027: Astra Aeterna merchandise." data-i18n-content="merch.description" />
+    <meta name="description" content="Explore Batch 1 of The Premiere 2027 merch. See both sides of the Ringer Tee, Baby Tee and Long Sleeve, plus prices and preorder details." data-i18n-content="merch.description" />
     <title data-i18n="merch.pageTitle">Merch - The Premiere 2027</title>
     <link rel="icon" type="image/png" sizes="48x48" href="assets/premiere-favicon-48.png" />
     <link rel="stylesheet" href="fonts.css" />
@@ -27,12 +27,139 @@
       </div>
     </header>
     <main class="merch-main section-shell" id="main-content">
-      <div class="merch-starfield" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
-      <p class="eyebrow" data-i18n="merch.eyebrow">The Premiere 2027 / Objects in orbit</p>
-      <h1 data-i18n="merch.title">The collection<br />is <em>approaching.</em></h1>
-      <p class="merch-lede" data-i18n="merch.copy">Official Astra Aeterna merchandise will arrive here soon. Keep your eyes on the sky.</p>
-      <div class="merch-placeholder"><span class="orbital-line"></span><div class="shirt-shape"><span>✦</span></div><p data-i18n="merch.placeholder">MERCH DROPS<br />COMING SOON</p></div>
-      <a class="button button-primary" href="index.html" data-i18n="merch.back">Back to home <span>←</span></a>
+      <header class="merch-intro">
+        <div>
+          <p class="eyebrow"><span class="merch-spark" aria-hidden="true">✦</span> Astra Aeterna <span class="merch-rule"></span> Batch 1</p>
+          <h1 data-i18n="merch.title">Official <em>Merch</em></h1>
+          <p class="merch-deadline" data-i18n="merch.deadline">Preorder period <time datetime="2026-12-19">19 Dec 2026</time> – <time datetime="2027-01-12">12 Jan 2027</time></p>
+        </div>
+        <div class="merch-order">
+          <a class="button button-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdLX2O-gNn7rQsXKK-A4kSrSOqbLS7yAGJLUUMPuGrrdkxdfw/viewform" target="_blank" rel="noopener noreferrer" data-i18n="merch.order">Preorder on Google Forms <span aria-hidden="true">↗</span></a>
+          <small data-i18n="merch.login">Google may ask you to sign in.</small>
+        </div>
+      </header>
+
+      <!-- Each viewport frames one side of the original 2160 × 2700 design sheet.
+           The entire sheet remains available from the link without JavaScript. -->
+      <svg class="merch-defs" width="0" height="0" aria-hidden="true">
+        <defs>
+          <image id="ringer-sheet" href="assets/merch/ringer-tee.webp" width="2160" height="2700" />
+          <clipPath id="ringer-cut"><path d="M144 1152 331 977 511 899Q606 940 703 899L883 977 1069 1152 944 1307 885 1267 884 1685H328V1267L269 1307Z"/></clipPath>
+          <g id="ringer-front" transform="translate(-106 -812)"><g clip-path="url(#ringer-cut)"><use href="#ringer-sheet"/></g></g>
+          <g id="ringer-back" transform="translate(-106 -812)"><g clip-path="url(#ringer-cut)"><use href="#ringer-sheet" x="-938"/></g></g>
+
+          <image id="baby-sheet" href="assets/merch/baby-tee.webp" width="2160" height="2700" />
+          <clipPath id="baby-cut"><path d="M165 1021Q226 975 352 902Q422 885 511 876C553 943 665 943 708 876Q800 885 868 902Q994 975 1055 1021C1066 1069 1003 1128 925 1200Q904 1197 879 1179Q820 1374 832 1453Q842 1545 882 1652Q609 1754 338 1652Q378 1545 388 1453Q400 1374 341 1179Q316 1197 295 1200C217 1128 154 1069 165 1021Z"/></clipPath>
+          <g id="baby-front" transform="translate(-110 -810)"><g clip-path="url(#baby-cut)"><use href="#baby-sheet"/></g></g>
+          <g id="baby-back" transform="translate(-110 -810)"><g clip-path="url(#baby-cut)"><use href="#baby-sheet" x="-970"/></g></g>
+
+          <image id="long-sheet" href="assets/merch/long-sleeve.webp" width="2160" height="2700" />
+          <clipPath id="long-front-cut"><path d="M274 1661C288 1271 264 1280 341 952Q350 912 391 901L533 848Q615 884 696 848L834 901Q874 912 883 952C956 1260 938 1296 950 1661L870 1658Q866 1429 812 1186Q794 1170 795 1212C785 1394 803 1513 805 1674Q610 1702 419 1674C421 1513 439 1394 429 1212Q430 1170 412 1186Q358 1429 354 1658Z"/></clipPath>
+          <clipPath id="long-back-cut"><path d="M1244 1661C1256 1271 1235 1255 1308 951Q1316 901 1352 882L1509 822Q1589 857 1671 822L1827 882Q1863 901 1871 951C1944 1255 1923 1271 1935 1661L1854 1658Q1852 1419 1795 1168Q1776 1154 1778 1212C1768 1394 1786 1513 1788 1674Q1589 1701 1391 1674C1393 1513 1411 1394 1401 1212Q1402 1154 1384 1168Q1327 1419 1325 1658Z"/></clipPath>
+          <g id="long-front" transform="translate(-112 -790)"><g clip-path="url(#long-front-cut)"><use href="#long-sheet"/></g></g>
+          <g id="long-back" transform="translate(-1090 -775)"><g clip-path="url(#long-back-cut)"><use href="#long-sheet"/></g></g>
+          <g id="merch-expand" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5M7.5 10.5h6M10.5 7.5v6"/>
+          </g>
+          <g id="merch-chat-icon" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+            <path d="M4.4 17.1a9.2 9.2 0 1 1 3 2.9l-5 1.4Z"/>
+            <path fill="currentColor" stroke="none" d="M8.3 7c.4-.2 1.1-.2 1.3.2l1 2.3c.2.4-.4 1-.9 1.6.7 1.5 1.9 2.6 3.4 3.2.5-.5 1-1.6 1.5-1.4l2.4 1.2c.5.3.1 1.7-.4 2.2-1.1 1.1-2.5 1-4.5 0-2.5-1.1-4.3-3.3-5.1-5.2-.6-1.5-.3-3.1 1.3-4.1Z"/>
+          </g>
+        </defs>
+      </svg>
+
+      <div class="merch-grid">
+        <article class="merch-product">
+          <div class="merch-view" data-design="ringer">
+            <a class="merch-preview" href="assets/merch/ringer-tee.webp" data-i18n-aria="merch.ringer" aria-label="Enlarge Ringer Tee">
+              <svg class="merch-shirt" viewBox="0 0 1000 960" aria-hidden="true"><use href="#ringer-front"/></svg>
+              <svg class="merch-expand" viewBox="0 0 24 24" aria-hidden="true"><use href="#merch-expand"/></svg>
+            </a>
+            <div class="merch-sides" role="group" aria-label="Ringer Tee">
+              <button type="button" data-side="front" aria-pressed="true" data-i18n="merch.front">Front</button>
+              <button type="button" data-side="back" aria-pressed="false" data-i18n="merch.back">Back</button>
+            </div>
+          </div>
+          <h2>Ringer Tee</h2>
+          <dl class="merch-prices">
+            <div><dt lang="en">Early bird</dt><dd>Rp 90.000</dd></div>
+            <div><dt data-i18n="merch.regular">Regular</dt><dd>Rp 100.000</dd></div>
+          </dl>
+        </article>
+        <article class="merch-product">
+          <div class="merch-view" data-design="baby">
+            <a class="merch-preview" href="assets/merch/baby-tee.webp" data-i18n-aria="merch.baby" aria-label="Enlarge Baby Tee">
+              <svg class="merch-shirt" viewBox="0 0 1000 960" aria-hidden="true"><use href="#baby-front"/></svg>
+              <svg class="merch-expand" viewBox="0 0 24 24" aria-hidden="true"><use href="#merch-expand"/></svg>
+            </a>
+            <div class="merch-sides" role="group" aria-label="Baby Tee">
+              <button type="button" data-side="front" aria-pressed="true" data-i18n="merch.front">Front</button>
+              <button type="button" data-side="back" aria-pressed="false" data-i18n="merch.back">Back</button>
+            </div>
+          </div>
+          <h2>Baby Tee</h2>
+          <dl class="merch-prices">
+            <div><dt lang="en">Early bird</dt><dd>Rp 90.000</dd></div>
+            <div><dt data-i18n="merch.regular">Regular</dt><dd>Rp 100.000</dd></div>
+          </dl>
+        </article>
+        <article class="merch-product">
+          <div class="merch-view" data-design="long">
+            <a class="merch-preview" href="assets/merch/long-sleeve.webp" data-i18n-aria="merch.long" aria-label="Enlarge Long Sleeve">
+              <svg class="merch-shirt" viewBox="0 0 1000 960" aria-hidden="true"><use href="#long-back"/></svg>
+              <svg class="merch-expand" viewBox="0 0 24 24" aria-hidden="true"><use href="#merch-expand"/></svg>
+            </a>
+            <div class="merch-sides" role="group" aria-label="Long Sleeve">
+              <button type="button" data-side="front" aria-pressed="false" data-i18n="merch.front">Front</button>
+              <button type="button" data-side="back" aria-pressed="true" data-i18n="merch.back">Back</button>
+            </div>
+          </div>
+          <h2>Long Sleeve</h2>
+          <dl class="merch-prices">
+            <div><dt data-i18n="merch.fixed">Fixed price</dt><dd>Rp 110.000</dd></div>
+          </dl>
+        </article>
+      </div>
+      <section class="merch-help" aria-labelledby="merch-help-title">
+        <a class="merch-poster" href="assets/merch/batch-1.webp" target="_blank" rel="noopener noreferrer">
+          <img src="assets/merch/batch-1.webp" width="983" height="2048" loading="lazy" alt="Batch 1 poster with preorder QR code" data-i18n-alt="merch.posterAlt" />
+          <span data-i18n="merch.poster">View poster ↗</span>
+        </a>
+        <div class="merch-guide">
+          <h2 id="merch-help-title" data-i18n="merch.guide">Before you order</h2>
+          <p data-i18n="merch.instructions">Check the size chart and confirm which price applies in the form. Double-check your details and order before submitting.</p>
+          <a class="merch-text-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdLX2O-gNn7rQsXKK-A4kSrSOqbLS7yAGJLUUMPuGrrdkxdfw/viewform" target="_blank" rel="noopener noreferrer" data-i18n="merch.open">Open preorder form <span aria-hidden="true">↗</span></a>
+        </div>
+        <address class="merch-contacts">
+          <h3 data-i18n="merch.questions">Merch questions? Chat on WhatsApp</h3>
+          <a href="https://wa.me/6281993250610" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#merch-chat-icon"/></svg>
+            Felicity <span>0819-9325-0610</span><b aria-hidden="true">↗</b>
+          </a>
+          <a href="https://wa.me/6289521398854" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#merch-chat-icon"/></svg>
+            Carren <span>0895-2139-8854</span><b aria-hidden="true">↗</b>
+          </a>
+        </address>
+      </section>
+      <dialog class="merch-zoom" aria-labelledby="merch-zoom-title">
+        <h2 id="merch-zoom-title"></h2>
+        <form method="dialog"><button type="submit" autofocus data-i18n-aria="merch.close" aria-label="Close preview">×</button></form>
+        <div class="merch-zoom-body"></div>
+      </dialog>
+
+      <aside class="merch-next">
+        <svg viewBox="0 0 82 72" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="25" cy="17" r="13"/><path d="M16 20a9 9 0 0 1 11-12M32 24l7 8m-5-5 4-3q4-2 7 3t-2 8l-3 2q-5 2-7-1t-1-5"/>
+          <path d="M51 28q2-2 3 1l3 11 11 5q3 1 0 3l-10 6-2 12q-1 3-3 1l-9-8-12 2q-3 0-2-3l5-11-6-10q-2-3 2-3l12 1Z" fill="currentColor" fill-opacity=".15"/>
+          <path d="M63 12v12m-6-6h12M12 40v8m-4-4h8M72 59v6m-3-3h6"/>
+        </svg>
+        <div>
+          <p class="eyebrow" data-i18n="merch.next">Coming soon</p>
+          <h2 data-i18n="merch.keychains">Keychains and more</h2>
+        </div>
+        <a class="merch-text-link" href="https://www.instagram.com/thepremierebypskg/" rel="noopener noreferrer" target="_blank" data-i18n="merch.follow">Follow us on Instagram <span aria-hidden="true">↗</span></a>
+      </aside>
     </main>
     <footer class="site-footer">
       <address class="footer-inquiries">
